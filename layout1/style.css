@@ -1,0 +1,67 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+#logo {
+  width: 100%;
+  height: 10vh;
+  padding: 4vh;
+  background-color: blueviolet;
+}
+
+#logo ul {
+  list-style-type: none;
+  display: flex;
+  flex-wrap: wrap;
+  width: fit-content;
+  margin: auto;
+}
+
+#logo ul li {
+  margin-right: 2rem;
+}
+
+#logo ul a {
+  text-decoration: none;
+  color: white;
+}
+
+#logo ul li a#current {
+  color: aqua;
+}
+
+nav {
+  width: 100%;
+  height: 5vh;
+  background-color: burlywood;
+}
+
+header {
+  width: 100%;
+  height: 20vh;
+  background-color: aquamarine;
+}
+
+section#parent {
+  display: flex;
+}
+
+#parent aside {
+  width: 30%;
+  height: 60vh;
+  background-color: brown;
+}
+
+#parent main {
+  width: 70%;
+  height: 60vh;
+  background-color: cadetblue;
+}
+
+footer {
+  width: 100%;
+  height: 5vh;
+  background-color: coral;
+}
